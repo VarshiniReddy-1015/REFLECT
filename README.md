@@ -16,7 +16,7 @@ Reflect is a secure, interactive journaling web application designed to help use
 
 ---
 
-## 🛠 Tech Stack & Tools
+## 🛠 Tech Stack & Tools 
 
 ### Frontend
 | Technology | Function in App | Why Chosen |
